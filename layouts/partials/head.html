@@ -19,8 +19,11 @@
   {{ partialCached "head_css.html" "" "" }}
 
   <!-- Icons -->
-  <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/apple-touch-icon-144-precomposed.png">
-  <link rel="shortcut icon" href="/favicon.png">
+  <!-- favicon.svg turns its dark lines white when the browser is in dark mode;
+       favicon.ico is the fallback; the home-screen icon keeps its navy tile. -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <!-- RSS etc -->
   {{ range .AlternativeOutputFormats -}}

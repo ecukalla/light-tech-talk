@@ -16,3 +16,17 @@
 .social-icons a:hover {
   color: #000;       /* Darker color on hover */
 }
+
+/* Site logo beside the title in the sidebar */
+.sidebar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.sidebar-logo {
+  flex: none;
+  width: 3.5rem;
+  height: 3.5rem;
+}
