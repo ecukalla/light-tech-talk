@@ -20,3 +20,4 @@ public/
 # Backup Files
 
 .idea
+.DS_Store
